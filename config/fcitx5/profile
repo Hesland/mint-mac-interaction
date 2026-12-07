@@ -11,17 +11,5 @@ Layout=
 Name=pinyin
 Layout=
 
-[Groups/0/Items/2]
-Name=rime
-Layout=
-
-[Groups/0/Items/3]
-Name=cangjie
-Layout=
-
-[Groups/0/Items/4]
-Name=keyboard-cn-altgr-pinyin
-Layout=
-
 [GroupOrder]
 0=默认
