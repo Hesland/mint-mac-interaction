@@ -1,0 +1,12 @@
+# Local backups and generated files
+mac-interaction-backup/
+backup/
+backups/
+*.zip
+*.bak
+*.log
+__pycache__/
+*.py[cod]
+.env
+.env.*
+*~

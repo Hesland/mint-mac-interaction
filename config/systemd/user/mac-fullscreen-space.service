@@ -1,0 +1,15 @@
+[Unit]
+Description=实验性全屏独立工作区（X11）
+After=graphical-session.target
+StartLimitIntervalSec=60
+StartLimitBurst=3
+
+[Service]
+Type=simple
+Environment=DISPLAY=:0
+ExecStart=/usr/bin/python3 %h/mac-interaction/scripts/fullscreen-space.py
+Restart=on-failure
+RestartSec=5
+
+[Install]
+WantedBy=graphical-session.target

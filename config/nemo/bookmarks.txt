@@ -1,0 +1,9 @@
+file://@HOME@ 主目录
+file://@HOME@/Desktop 桌面
+file://@HOME@/%E6%96%87%E6%A1%A3 文档
+file://@HOME@/%E4%B8%8B%E8%BD%BD 下载
+file://@HOME@/%E5%9B%BE%E7%89%87 图片
+file://@HOME@/%E9%9F%B3%E4%B9%90 音乐
+file://@HOME@/%E8%A7%86%E9%A2%91 视频
+file://@HOME@/mac-interaction 工作区 mac-interaction
+file:///usr/share/applications 应用程序

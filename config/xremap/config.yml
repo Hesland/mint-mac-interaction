@@ -1,0 +1,54 @@
+# xremap (X11 版) —— Cmd(Super) 应用级映射原型。物理 Ctrl 不动。
+# 不映射：Super-Tab / Super-grave / Super-space / 单击 Super（交给 Cinnamon / Ulauncher）。
+keymap:
+  - name: Cmd shortcuts for terminals (Ctrl+C 仍是中断)
+    application:
+      only: &terminals
+        - /(?i)^(xfce4-terminal|gnome-terminal.*|kitty|alacritty|tilix|terminator|konsole|xterm|urxvt|org\.wezfurlong\.wezterm)$/
+    remap:
+      Super-c: Ctrl-Shift-c
+      Super-v: Ctrl-Shift-v
+      Super-t: Ctrl-Shift-t
+      Super-n: Ctrl-Shift-n
+      Super-w: Ctrl-Shift-w
+      Super-f: Ctrl-Shift-f
+      Super-a: Ctrl-Shift-a
+
+  # 仅 Nemo 文件窗口；锚定类名，不匹配 nemo-desktop 桌面。
+  - name: Nemo file manager
+    application:
+      only: /(?i)^nemo$/
+    remap:
+      Super-Shift-g: Ctrl-l
+      Super-Up: Alt-Up
+      Super-Down: Alt-Down
+      Super-leftbrace: Alt-Left
+      Super-rightbrace: Alt-Right
+      # 文本框内也会发送 Delete；Return 保留原生行为，重命名用 F2。
+      Super-backspace: Delete
+      Super-Shift-dot: Ctrl-h
+      Super-Shift-n: Ctrl-Shift-n
+
+  - name: Cmd shortcuts for non-terminal apps
+    application:
+      not: *terminals
+    remap:
+      Super-c: Ctrl-c
+      Super-v: Ctrl-v
+      Super-x: Ctrl-x
+      Super-a: Ctrl-a
+      Super-z: Ctrl-z
+      Super-Shift-z: Ctrl-Shift-z
+      Super-s: Ctrl-s
+      Super-f: Ctrl-f
+      Super-g: Ctrl-g
+      Super-n: Ctrl-n
+      Super-t: Ctrl-t
+      Super-w: Ctrl-w
+      Super-r: Ctrl-r
+      Super-l: Ctrl-l
+      Super-o: Ctrl-o
+      Super-p: Ctrl-p
+      Super-q: Ctrl-q
+      Super-Shift-t: Ctrl-Shift-t
+      Super-Shift-n: Ctrl-Shift-n

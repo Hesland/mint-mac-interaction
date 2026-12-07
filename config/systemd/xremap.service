@@ -1,0 +1,14 @@
+[Unit]
+Description=xremap (Mac-style Cmd key remap, prototype)
+After=graphical.target
+
+[Service]
+Type=simple
+Environment=DISPLAY=:0
+Environment=XAUTHORITY=@HOME@/.Xauthority
+ExecStart=/usr/local/bin/xremap @HOME@/.config/xremap/config.yml --watch=device
+Restart=no
+# 注意：未经 kbd-confirm.sh 确认前不会 enable（开机不自启）
+
+[Install]
+WantedBy=graphical.target
